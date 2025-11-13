@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polinomios en C++</title>
+  <style>
+    body {
+      background-color: #f8f0f0;
+      font-family: 'Segoe UI', sans-serif;
+      color: #333;
+      padding: 20px;
+    }
+    h1 {
+      color: #b33a3a;
+      text-align: center;
+      text-shadow: 1px 1px 2px #ffcccc;
+    }
+    pre {
+      background-color: #fff;
+      border: 2px solid #d27b7b;
+      border-radius: 10px;
+      padding: 20px;
+      overflow-x: auto;
+      font-size: 1em;
+      color: #222;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+    a {
+      display: inline-block;
+      margin-top: 15px;
+      text-decoration: none;
+      color: white;
+      background-color: #b33a3a;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    a:hover {
+      background-color: #d65c5c;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Ejemplo de Polinomios en C++</h1>
+
+  <header>  Una empresa obtiene con la venta de un articulo 1 un ingreso de 3x²-7x+6400 y sus costos de producción son de 2x²-9x+2000. Por la venta de
+
+    articulo 2 tiene un ingreso de 3x²-6x+4000 y un costo de producción de 2x²-5x+3200
+    
+    ¿Cuál es la ganancia que obtiene dicha compañía con ambos articulos? (ganancia ingresos costos)
+    
+    Ayuda: Una posible solución para la resolución de la situación problemática es aplicar suma y resta de polinomios
+    
+    Se deben ingresar por teclado el coeficiente de cada término de cada polinomio según su grado.</header>
+
+  <pre><code>
+    #include <iostream>
+      using namespace std;
+      
+      int main() {
+          // ===================== POLINOMIOS BASE =====================
+           //Ingresos y costos de dos artículos (polinomios de grado 2)
+          int ingreso1[3] = {3, -7, 6400};
+          
+          int costo1[3]  = {2, -9, 2000};   // 2x^2 - 5x + 3200 
+      
+          int ingreso2[3] = {3, -6, 4000};  // 3x^2 - 6x + 4000
+          int costo2[3]   = {2, -5, 3200};  // 2x^2 - 9x + 2000 
+          
+         for(int i=0; i<3; i++){
+         cout<<"ingrese el numero de dato" << i+1<<endl;
+         cin>>ingreso1[i];
+      }
+      
+      for(int i=0; i<3; i++){
+         cout<<"ingrese el numero de costo" << i+1<<endl;
+         cin>>costo1[i];
+      }
+      
+      for(int i=0; i<3; i++){
+         cout<<"ingrese el numero de dato" << i+1<<endl;
+         cin>>ingreso2[i];
+      }
+      
+      for(int i=0; i<3; i++){
+         cout<<"ingrese el numero de costo" << i+1<<endl;
+         cin>>costo2[i];
+      }
+      
+      
+          
+      
+          cout << "===================== SUMA Y RESTA DE POLINOMIOS =======================" << endl;
+      
+          // ===================== INGRESO DE POLINOMIOS POR USUARIO =====================
+          // Pedimos 4 polinomios de grado 4 (P, Q, Z, J)
+          int P[5], Q[5], Z[5], J[5];
+      
+          cout << "\nIngrese los coeficientes de P(x):" << endl;
+          for (int i = 4; i >= 0; i--) {
+              cout << "Coeficiente de x^" << i << ": ";
+              cin >> P[i];
+          }
+      
+          cout << "\nIngrese los coeficientes de Q(x):" << endl;
+          for (int i = 4; i >= 0; i--) {
+              cout << "Coeficiente de x^" << i << ": ";
+              cin >> Q[i];
+          }
+      
+          cout << "\nIngrese los coeficientes de Z(x):" << endl;
+          for (int i = 4; i >= 0; i--) {
+              cout << "Coeficiente de x^" << i << ": ";
+              cin >> Z[i];
+          }
+      
+          cout << "\nIngrese los coeficientes de J(x):" << endl;
+          for (int i = 4; i >= 0; i--) {
+              cout << "Coeficiente de x^" << i << ": ";
+              cin >> J[i];
+          }
+      
+          // ===================== MOSTRAR POLINOMIOS =====================
+          auto mostrar = [](int poly[], int grado, string nombre) {
+              cout << nombre << "(x) = ";
+              for (int i = grado; i >= 0; i--) {
+                  if (poly[i] != 0) {
+                      cout << poly[i] << "x^" << i;
+                      if (i != 0) cout << " + ";
+                  }
+              }
+              cout << endl;
+          };
+      
+          cout << "\n==================== POLINOMIOS INGRESADOS ====================" << endl;
+          mostrar(P, 4, "P");
+          mostrar(Q, 4, "Q");
+          mostrar(Z, 4, "Z");
+          mostrar(J, 4, "J");
+      
+          // ===================== GANANCIAS DE ARTÍCULOS =====================
+          int ganancia1[3], ganancia2[3];
+          for (int i = 0; i < 3; i++) {
+              ganancia1[i] = ingreso1[i] - costo1[i];
+              ganancia2[i] = ingreso2[i] - costo2[i];
+          }
+      
+          cout << "\n==================== GANANCIAS ====================" << endl;
+          cout << "Ganancia Artículo 1: "
+               << ganancia1[0] << "x^2 + " << ganancia1[1] << "x + " << ganancia1[2] << endl;
+          cout << "Ganancia Artículo 2: "
+               << ganancia2[0] << "x^2 + " << ganancia2[1] << "x + " << ganancia2[2] << endl;
+      
+          // ===================== OPERACIÓN ENTRE GANANCIAS =====================
+          char operacion;
+          cout << "\nIngrese la operación a realizar con las ganancias (S para suma / R para resta): ";
+          cin >> operacion;
+      
+          int resultado[3];
+          if (operacion == 'S' || operacion == 's') {
+              for (int i = 0; i < 3; i++) {
+                  resultado[i] = ganancia1[i] + ganancia2[i];
+              }
+              cout << "\nResultado de la SUMA: "
+                   << resultado[0] << "x^2 + " << resultado[1] << "x + " << resultado[2] << endl;
+          } 
+          else if (operacion == 'R' || operacion == 'r') {
+              for (int i = 0; i < 3; i++) {
+                  resultado[i] = ganancia1[i] - ganancia2[i];
+              }
+              cout << "\nResultado de la RESTA: "
+                   << resultado[0] << "x^2 + " << resultado[1] << "x + " << resultado[2] << endl;
+          } 
+          else {
+              cout << "\nOperación no válida." << endl;
+          }
+      
+          cout << "\n==================== FIN DEL PROGRAMA ====================" << endl;
+          return 0;
+      }
+  </code></pre>
+
+  <div style="text-align:center;">
+    <a href="index.html">⬅ Volver al inicio</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<style type="text/css">
+        * {
+            padding: 0px;
+            margin: 0px;
+        }
+        #header {
+              margin: auto;
+              width: 500px;
+              font-family: Arial, Helvetica, sans-serif;
+        }
+        ul, ol ´{
+            list-style: none;
+        }
+        .nav li a {
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: block;
+        }
+        .nav li a {
+            background-color: hsl(0, 82%, 31%);
+        }
+        .nav > li {
+            float: left;
+        }
+        .nav li ul {
+            display:none;
+            position: absolute;
+            min-width:140px;
+        }
+        .nav li:hover > ul {
+            display: block;  
+        }
+        .nav li ul li {
+            position: relative;
+        }
+        
+        
+    </style>
+
+</li>
+    </ul>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>    
+                
+    
+        <ul>
+            <li class="dropdown">
+                <a href="#">Tipos ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="monomios.html">Monomios</a></li>
+                    <li><a href="binomios.html">Binomios</a></li>
+                    <li><a href="trinomios.html">Trinomios</a></li>
+                </ul>
+                <li><a href="polinomios_cpp.html">Polinomios en C++</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+</div>
+
+
+    <header>
+        <h1>origen de los polinomios</h1>
+        <p><h3>
+La palabra polinomio viene del griego: “poly” (muchos) y “nomos” (términos).
+Los primeros usos se remontan a la antigüedad, cuando matemáticos griegos, hindúes y árabes trabajaban con expresiones algebraicas para resolver problemas geométricos y numéricos.
+Con el tiempo, en el siglo XVII, gracias a matemáticos como René Descartes e Isaac Newton, los polinomios comenzaron a usarse formalmente en el álgebra moderna</h3></p>
+    </main>
+    </header>
+
+
+
+
+
+    <header>
+        <title>Contenido Polinomios</title>
+  <style>
+    .contenido {
+      display: none; /* Oculto al inicio */
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 8px;
+      background: #f8dada;
+    }
+    .boton-toggle {
+      cursor: pointer;
+      color: #bb373e;
+      text-decoration: underline;
+    }
+  </style>
+</head>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Polinomios - Página Principal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="https://media.gcflearnfree.org/content/610d5fdb4180fe0f2cd4c522_08_06_2021/Suma%20polinomios.png">
+
+</head>
+
+<body>
+    <footer>
+        <p>&copy; 2025 - Proyecto Polinomios</p>
+    </footer>
+    <header>
+        <h1>Bienvenidos al mundo de los Polinomios</h1>
+
+
+</li>
+    </ul>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>    
+                
+    
+        <ul>
+            <li class="dropdown">
+                <a href="#">Tipos ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="monomios.html">Monomios</a></li>
+                    <li><a href="binomios.html">Binomios</a></li>
+                    <li><a href="trinomios.html">Trinomios</a></li>
+                </ul>
+                <li><a href="polinomios_cpp.html">Polinomios en C++</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+</div>
+
+
+    <header>
+        <h1>origen de los polinomios</h1>
+        <p><h3>
+La palabra polinomio viene del griego: “poly” (muchos) y “nomos” (términos).
+Los primeros usos se remontan a la antigüedad, cuando matemáticos griegos, hindúes y árabes trabajaban con expresiones algebraicas para resolver problemas geométricos y numéricos.
+Con el tiempo, en el siglo XVII, gracias a matemáticos como René Descartes e Isaac Newton, los polinomios comenzaron a usarse formalmente en el álgebra moderna</h3></p>
+    </main>
+    </header>
+
+
+
+
+
+    <header>
+        <title>Contenido Polinomios</title>
+  
+</head>
+
+
+<h3>
+  Contenido <span id="toggleBtn" class="boton-toggle">[Mostrar]</span>
+</h3>
+
+<div id="contenido" class="contenido">
+  <ol>
+    <li>¿Qué es un polinomio?</li>
+    <li>Términos de un polinomio</li>
+    <li>Elementos de un polinomio</li>
+    <li>Clasificación o tipos de polinomios</li>  <!--lineas de texto, que aparece por pantalla-->
+    <li>Orden de un polinomio</li>
+    <li>Operaciones con polinomios
+      <ol>
+        <li>Resta de polinomios</li>
+        <li>suma de polinomios</li>
+        <li>Multiplicación de polinomios</li>
+        <li>División de polinomios</li>
+      </ol>
+    </li>
+  </ol>
+</div>
+
+<script>
+  const toggleBtn = document.getElementById("toggleBtn");
+  const contenido = document.getElementById("contenido");
+
+  toggleBtn.addEventListener("click", () => {
+    if (contenido.style.display === "none" || contenido.style.display === "") {
+      contenido.style.display = "block";
+      toggleBtn.textContent = "[Ocultar]";
+    } else {
+      contenido.style.display = "none";
+      toggleBtn.textContent = "[Mostrar]";
+    }
+  });
+</script>
+
+
+         <main>
+        <title>Teorías de Polinomios</title>
+  
+</head>
+
+  <h1>Teorías de los Polinomios</h1>
+
+  <ul>
+    <li><strong>Definición:</strong> Un polinomio es una expresión algebraica formada por la suma de términos con coeficientes y potencias enteras no negativas de una variable.</li>
+    <li><strong>Grado del polinomio:</strong> El mayor exponente de la variable indica el grado. Ej: P(x) = 4x³ + 2x² - 5 → grado 3.</li>
+    <li><strong>Raíces o ceros:</strong> Son los valores de x que hacen que el polinomio valga 0. Ej: P(x) = (x-2)(x+1) → raíces: x=2 y x=-1.</li>
+    <li><strong>Teorema del Resto:</strong> Si dividís un polinomio P(x) por (x-a), el resto es P(a).</li>
+    <li><strong>Teorema del Factor:</strong> Si P(a)=0, entonces (x-a) es un factor del polinomio.</li>
+    <li><strong>División de polinomios:</strong> Se pueden dividir usando el algoritmo de la división o factorizando.</li>
+    <li><strong>Clasificación:</strong> 
+      <ul>
+        <li>Monomio (1 término)</li>
+        <li>Binomio (2 términos)</li>
+        <li>Trinomio (3 términos)</li>
+        <li>Polinomio (4 o más términos)</li>
+      </ul>
+    </li>
+  </ul>
+
+
+
+        
+    </header>
+<header>
+    <main>
+        <h1>¿Qué es un polinomio?</h1>
+        <img src="https://wikimat.es/wp-content/uploads/2019/02/T%C3%A9rminos-de-un-Polinomio.jpg" alt="Gráfico de polinomio">
+        <p>Un polinomio es una expresión algebraica formada por la suma o resta de monomios, donde cada término tiene una parte numérica (coeficiente) y una parte literal (letra elevada a un exponente entero no negativo).
+Son muy usados en matemática, física, programación y economía, porque permiten modelar y resolver muchos problemas
+ Ejemplo: P(x) = 2x² + 3x + 5.</p>
+        <p>Los polinomios tienen aplicaciones en matemáticas, física y computación.</p>
+    </main>
+</header>
+
+    <header>
+<title>Términos de un Polinomio</title>
+  
+</head>
+
+
+  <h1>Términos de un Polinomio</h1>
+
+  <img src="https://polinomiosweb.com/wp-content/uploads/2021/08/TERMINO-POLINOMIO-1024x406.jpg" alt="">
+
+  <div class="caja">
+    <p>Un <strong>término</strong> es cada parte que forma el polinomio, separada por <code>+</code> o <code>-</code>.  
+    Cada término se compone de:</p>
+
+    <ul>
+      <li><strong>Coeficiente:</strong> número que multiplica a la variable. Ej: en <em>5x²</em>, el coeficiente es <strong>5</strong>.</li>
+      <li><strong>Parte literal (variable):</strong> la letra (x, y, etc.). Ej: en <em>5x²</em>, la variable es <strong>x</strong>.</li>
+      <li><strong>Exponente:</strong> número al que se eleva la variable. Ej: en <em>5x²</em>, el exponente es <strong>2</strong>.</li>
+    </ul>
+
+    <div class="ejemplo">
+      <p><strong>Ejemplo:</strong></p>
+      <p>P(x) = 7x³ − 4x² + 2x − 9</p>
+      <ul>
+        <li>7x³ → coef. 7, var. x, exp. 3</li>
+        <li>−4x² → coef. −4, var. x, exp. 2</li>
+        <li>2x → coef. 2, var. x, exp. 1</li>
+        <li>−9 → término independiente</li>
+      </ul>
+    </div>
+  </div>
+
+
+
+    </header>
+    <header>
+        <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasificación de Polinomios</title>
+    
+</head>
+
+    <h1>Clasificación de Polinomios</h1>
+    <p>Los polinomios se pueden clasificar de distintas maneras según sus características. Esta clasificación ayuda a entender mejor su estructura y a saber cómo se comportan en operaciones matemáticas. Los principales criterios son: <strong>número de términos</strong>, <strong>grado del polinomio</strong> y <strong>tipo de coeficientes</strong>.</p>
+
+    <h2>1️⃣ Según el número de términos</h2>
+    <p>El número de términos de un polinomio determina su tipo:</p>
+    <p><strong>Monomio:</strong> Un solo término.</p>
+    <div class="example"><h2>5x, 7</h2></div>
+    <p><strong>Binomio:</strong> Dos términos.</p>
+    <div class="example"><h2>x + 3</h2></div>
+    <p><strong>Trinomio:</strong> Tres términos.</p>
+    <div class="example"><h2>x² + 2x + 1</h2></div>
+    <p><strong>Polinomio:</strong> Cuatro o más términos.</p>
+    <div class="example"><h2>x³ + x² + x + 1</h2></div>
+
+    <h2>2️⃣ Según el grado</h2>
+    <p>El grado de un polinomio es el mayor exponente de la variable. Esto indica la “potencia máxima” y la forma de su gráfica:</p>
+    <p><strong>Grado 0 (constante):</strong></p>
+    <div class="example"><h2>7</h2></div>
+    <p><strong>Grado 1 (lineal):</strong></p>
+    <div class="example"><h2>2x + 3</h2></div>
+    <p><strong>Grado 2 (cuadrático):</strong></p>
+    <div class="example"><h2>x² + 5x + 6</h2></div>
+    <p><strong>Grado 3 (cúbico):</strong></p>
+    <div class="example"><h2>x³ + 2x² + x + 1</h2></div>
+
+    <h2>3️⃣ Según el tipo de coeficientes</h2>
+    <p>Dependiendo de los números que acompañan a las variables, los polinomios pueden ser:</p>
+    <p><strong>Enteros:</strong></p>
+    <div class="example"><h2>>x² + 3x + 2</h2></div>
+    <p><strong>Fraccionarios:</strong></p>
+    <div class="example"><h2>½x² + ¾x + 1</h2></div>
+    <p><strong>Reales:</strong></p>
+    <div class="example"><h2>πx² + √2x + 1</h2></div>
+    <p><strong>Complejos:</strong></p>
+    <div class="example"> <h2>(2 + i)x² + (1 - i)x + 3</h2></div>
+
+
+    </header>
+    <header>
+        <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orden de un Polinomio</title>
+    
+</head>
+
+    <h1>Orden de un Polinomio</h1>
+    <p>El <strong>orden de un polinomio</strong> se refiere a la forma en que se escriben sus términos según los exponentes de la variable. Esto es importante porque facilita la lectura, comparación y operaciones como suma, resta o multiplicación de polinomios.</p>
+
+    <h2>1️⃣ Orden Descendente</h2>
+    <p>En el <strong>orden descendente</strong>, los términos se escriben de <strong>mayor a menor exponente</strong>. El término con el exponente más alto va primero y el constante al final.</p>
+    <div class="example">5x⁴ + 3x³ + x² + 7</div>
+    <div class="tip">
+        Ventajas:
+        <ul>
+            <li>Facilita identificar el <strong>grado</strong> del polinomio.</li>
+            <li>Es la forma más usada en libros, apuntes y exámenes.</li>
+            <li>Ayuda a organizar operaciones algebraicas como suma y resta.</li>
+        </ul>
+    </div>
+
+    <h2>2️⃣ Orden Ascendente</h2>
+    <p>En el <strong>orden ascendente</strong>, los términos se escriben de <strong>menor a mayor exponente</strong>. Se empieza por el término constante y se termina con el de mayor exponente.</p>
+    <div class="example">7 + x² + 3x³ + 5x⁴</div>
+    <div class="tip">
+        Ventajas:
+        <ul>
+            <li>Útil para derivadas o integrales en cálculo.</li>
+            <li>Facilita la suma y resta alineando términos de igual grado.</li>
+        </ul>
+    </div>
+
+    <h2>🔹 Nota Importante</h2>
+    <p>El orden <strong>no cambia el valor del polinomio</strong>, pero sí cambia la manera de leerlo y trabajar con él. La forma descendente es la más habitual, mientras que la ascendente se usa en casos específicos.</p>
+
+
+    </header>
+
+    <header>
+        <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operaciones con Polinomios</title>
+    
+</head>
+
+    <h1>Operaciones con Polinomios</h1>
+    <p>Los polinomios se pueden <strong>sumar, restar, multiplicar y dividir</strong>. Cada operación se basa en combinar términos semejantes, es decir, los que tienen la misma variable y el mismo exponente.</p>
+
+    <h2>1️⃣ Suma de polinomios</h2>
+    <p>Para sumar polinomios, sumamos los términos semejantes.</p>
+    <div class="example">(3x² + 2x + 1) + (x² + 4x + 5) = 4x² + 6x + 6</div>
+    <div class="tip">
+        Explicación: 3x² + x² = 4x², 2x + 4x = 6x, 1 + 5 = 6
+    </div>
+
+    <h2>2️⃣ Resta de polinomios</h2>
+    <p>Para restar polinomios, cambiamos el signo del segundo polinomio y sumamos.</p>
+    <div class="example">(5x³ + 2x - 1) - (2x³ + 4x + 3) = 3x³ - 2x - 4</div>
+    <div class="tip">
+        Explicación: 5x³ - 2x³ = 3x³, 2x - 4x = -2x, -1 - 3 = -4
+    </div>
+
+    <h2>3️⃣ Multiplicación de polinomios</h2>
+    <p>Multiplicamos cada término de un polinomio por todos los términos del otro.</p>
+    <div class="example">(x + 2)(x² + 3) = x³ + 2x² + 3x + 6</div>
+    <div class="tip">
+        Explicación: x(x² + 3) = x³ + 3x, 2(x² + 3) = 2x² + 6, sumando: x³ + 2x² + 3x + 6
+    </div>
+
+    <h2>4️⃣ División de polinomios</h2>
+    <p>Se puede usar división larga o sintética. Dividimos el término de mayor grado del dividendo entre el mayor grado del divisor y repetimos hasta que el residuo sea menor que el divisor.</p>
+    <div class="example">(x² + 3x + 2) ÷ (x + 1) = x + 2</div>
+    <div class="tip">
+        Explicaci</body>
+    </header>
+
+
+<head>
+    <meta charset="UTF-8">
+    <title>Polinomios - Página Principal</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polinomios Decorado</title>
+    
+</head>
+
+   
+    <section>
+        <h2>Resumen</h2>
+        <p>En este sitio aprenderás sobre cada tipo de polinomio. Navegá por el menú para descubrir cada sección con contenido claro y ejemplos.</p>
+    </section>
+
+    <section>
+        <h2>¿Por qué estudiar polinomios?</h2>
+        <p>Los polinomios son fundamentales en matemáticas y programación. Saber distinguirlos te ayuda a resolver ecuaciones y entender funciones.</p>
+    </section>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compartir en Redes</title>
+
+</head>
+
+
+<h2>Compartí esta página</h2>
+<div class="share-container">
+    <!-- Facebook -->
+    <a class="share-button facebook" href="https://www.facebook.com/sharer/sharer.php?u=TU_URL_AQUI" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">Facebook
+    </a>
+    
+    <!-- Twitter -->
+    <a class="share-button twitter" href="https://twitter.com/intent/tweet?url=TU_URL_AQUI&text=Texto+de+tu+pagina" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter">Twitter
+    </a>
+    
+    <!-- Pinterest -->
+    <a class="share-button pinterest" href="https://pinterest.com/pin/create/button/?url=TU_URL_AQUI&media=IMAGEN_URL&description=Texto" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/pinterest.svg" alt="Pinterest">Pinterest
+    </a>
+    
+    <!-- WhatsApp -->
+    <a class="share-button whatsapp" href="https://api.whatsapp.com/send?text=Texto+de+tu+pagina+TU_URL_AQUI" target="_blank">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp">WhatsApp
+    </a>
+</div>
+
+
+
+    <footer>
+        <p>© 2025 Polinomios. Todos los derechos reservados ❤️</p>
+    </footer>
+
+    
+</body>
+</html>
